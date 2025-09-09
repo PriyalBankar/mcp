@@ -1,0 +1,7 @@
+mcp[cli]>=1.13.1
+openai>=1.107.0
+pillow>=11.3.0
+pyautogui
+pyscreeze>=1.0.1
+python-dotenv>=1.1.1
+requests>=2.32.5
